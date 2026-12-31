@@ -1,6 +1,6 @@
 [![Many ways to make. Room to begin. An Iowa garden, a solar-powered controller and a wooden instrument.](https://raw.githubusercontent.com/ManyWaysWorkshop/.github/main/profile/workshop.png)](https://manywaysworkshop.com/)
 
-**We’re a family workshop in Ely, Iowa.** We started with two front gardens to water. These days, a valve and a speaker take turns on the workbench.
+<img src="many-ways-mark.png" width="48" height="48" align="absmiddle" alt="Many Ways Workshop"> **We’re a family workshop in Ely, Iowa.** We started with two front gardens to water. These days, a valve and a speaker take turns on the workbench.
 
 ### <img src="https://raw.githubusercontent.com/ManyWaysWorkshop/.github/main/profile/garden.png" width="28" height="28" align="absmiddle" alt=""> &nbsp;Fieldstation
 
